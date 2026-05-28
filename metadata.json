@@ -1,0 +1,6 @@
+{
+  "name": "Spend Elon's Fortune",
+  "description": "An interactive web app to visualize the sheer scale of Elon Musk's wealth by purchasing everyday items and mega-projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
